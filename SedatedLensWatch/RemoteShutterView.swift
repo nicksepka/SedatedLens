@@ -30,14 +30,27 @@ struct RemoteShutterView: View {
     var body: some View {
         ZStack {
             WatchTheme.bg.ignoresSafeArea()
-            VStack(spacing: 5) {
-                viewfinder
-                statusLine
-                timerRow
-                shutterButton
+            // Side-by-side: the full 3:4 viewfinder fits the screen height on
+            // the left; status, timer and shutter share a column on the right.
+            // Everything is derived from the real screen size so the whole
+            // remote is visible at once on every watch size — no scrolling.
+            GeometryReader { geo in
+                let vfWidth = min(geo.size.width * 0.56, geo.size.height * 0.70)
+                HStack(alignment: .center, spacing: 6) {
+                    viewfinder
+                        .frame(width: vfWidth, height: vfWidth * 4 / 3)
+                    VStack(spacing: 3) {
+                        statusLine
+                        Spacer(minLength: 2)
+                        timerColumn
+                        Spacer(minLength: 2)
+                        shutterButton(size: min(46, geo.size.height * 0.26))
+                    }
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                }
+                .frame(width: geo.size.width, height: geo.size.height)
             }
-            .padding(.horizontal, 4)
-            .padding(.bottom, 2)
+            .padding(.horizontal, 3)
         }
         .onAppear {
             session.activate()
@@ -64,9 +77,11 @@ struct RemoteShutterView: View {
                 if showCaptureFlash, let shot = session.lastCapture {
                     capturedOverlay(shot)
                 } else if let frame = session.viewfinderImage {
+                    // Fit, not fill: the wearer sees the entire frame the
+                    // phone will capture, letterboxed if aspects differ.
                     Image(uiImage: frame)
                         .resizable()
-                        .scaledToFill()
+                        .scaledToFit()
                 } else {
                     placeholder
                 }
@@ -87,19 +102,18 @@ struct RemoteShutterView: View {
                     .frame(width: 6, height: 6)
                     .padding(6)
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
 
     private var placeholder: some View {
         VStack(spacing: 4) {
             Image(systemName: "iphone.gen3")
-                .font(.system(size: 18))
+                .font(.system(size: 14))
                 .foregroundStyle(WatchTheme.creamDim)
             Text("Open SedatedLens on iPhone")
-                .font(.system(size: 11, weight: .medium, design: .rounded))
+                .font(.system(size: 9, weight: .medium, design: .rounded))
                 .foregroundStyle(WatchTheme.creamDim)
                 .multilineTextAlignment(.center)
-                .padding(.horizontal, 8)
+                .padding(.horizontal, 4)
         }
     }
 
@@ -120,9 +134,10 @@ struct RemoteShutterView: View {
     private var statusLine: some View {
         let status = statusText
         return Text(status.0)
-            .font(.system(size: 10, weight: .semibold, design: .monospaced))
+            .font(.system(size: 9, weight: .semibold, design: .monospaced))
             .foregroundStyle(status.1)
-            .lineLimit(1)
+            .lineLimit(2)
+            .multilineTextAlignment(.center)
             .minimumScaleFactor(0.7)
             .frame(maxWidth: .infinity)
     }
@@ -138,17 +153,19 @@ struct RemoteShutterView: View {
 
     // MARK: - Timer picker
 
-    private var timerRow: some View {
-        HStack(spacing: 4) {
+    private var timerColumn: some View {
+        VStack(spacing: 3) {
             ForEach(timerOptions, id: \.self) { seconds in
                 let selected = timerChoice == seconds
                 Button {
                     timerChoice = seconds
                 } label: {
                     Text(seconds == 0 ? "OFF" : "\(seconds)s")
-                        .font(.system(size: 12, weight: .semibold, design: .rounded))
+                        .font(.system(size: 11, weight: .semibold, design: .rounded))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
                         .frame(maxWidth: .infinity)
-                        .padding(.vertical, 4)
+                        .padding(.vertical, 3)
                         .background(
                             Capsule().fill(selected ? WatchTheme.amber.opacity(0.25) : WatchTheme.surface)
                         )
@@ -168,7 +185,7 @@ struct RemoteShutterView: View {
         session.isPhoneReachable && !session.isWaitingForCapture
     }
 
-    private var shutterButton: some View {
+    private func shutterButton(size: CGFloat) -> some View {
         Button(action: fireShutter) {
             ZStack {
                 Circle()
@@ -179,11 +196,11 @@ struct RemoteShutterView: View {
                 } else {
                     Circle()
                         .fill(shutterEnabled ? WatchTheme.amber : WatchTheme.surfaceHi)
-                        .padding(5)
+                        .padding(4)
                 }
             }
         }
-        .frame(width: 54, height: 54)
+        .frame(width: size, height: size)
         .buttonStyle(.plain)
         .disabled(!shutterEnabled)
     }
