@@ -1,0 +1,807 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0222CB5068C0F14B33582ECF /* SmokeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64220BEE4E8AA1FAC1969ECE /* SmokeUITests.swift */; };
+		17699E738910583B1198EF61 /* WatchMessages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F76D0A6EC5CAC68E060E0F1 /* WatchMessages.swift */; };
+		192E50214CFC83D7D778E366 /* SedatedLensApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AFE113D87D6FA2C7D478C53 /* SedatedLensApp.swift */; };
+		1AB272C254329C6F075009CD /* EditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84032F22686405408545BEDC /* EditorView.swift */; };
+		1E4275445991A52B45F17829 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 189F51928DF40D7432544774 /* RootView.swift */; };
+		1EB4662FF06A8BEAC2F07DAD /* SedatedLensWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = F5721B240A9C129F640C87B9 /* SedatedLensWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		24BE744DB0F43D0948DA9434 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3B8A6E57FCFE08033C8426A /* GalleryView.swift */; };
+		29CAAA6A791D9C8545A26F98 /* RetouchCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F2DDE669CA978C877C84872 /* RetouchCanvas.swift */; };
+		29DE5B96FD140DEB5546C9A0 /* PhotoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBC8D35F928F8EC11FE5649F /* PhotoStore.swift */; };
+		2F05858461E81F1ECC96AE4A /* FilterEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C803FD644756FE86B92A1CFF /* FilterEngineTests.swift */; };
+		32F4E3FA896B92F64609F696 /* Contracts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35F4682B3D03C5F71EFBB3D8 /* Contracts.swift */; };
+		35CE48ABBB96D191C995D240 /* EditAdjustmentsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B716E3A2247008E3B70B2A5 /* EditAdjustmentsTests.swift */; };
+		38ED635E87543C6E9582089A /* ViewfinderComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E9EA111D398BA6BE4787CAF /* ViewfinderComponents.swift */; };
+		3A7F1738BADE9FE61C7756D6 /* RetroCameraCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B7E506FA5CB4D0596FD9E9C /* RetroCameraCatalog.swift */; };
+		429CA3197427ECCA0B9D1A10 /* SedatedLensWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAC8FC064F2E83CA3F31ED01 /* SedatedLensWatchApp.swift */; };
+		469571C0C4EEAB99153FB21A /* CameraService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72119DD34B462226C88D961D /* CameraService.swift */; };
+		4AB1ECDD91D00D035FFA58C9 /* EditorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1D83B856ED5FC7105F09683 /* EditorViewModel.swift */; };
+		5F68095E5BEC4AFA624B84DF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D93FDC3C27E2FCBC782F5279 /* Assets.xcassets */; };
+		6193A4C5CA2EE6C9EE65D074 /* PhoneSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 336634FDCD690571EFE43D8A /* PhoneSessionManager.swift */; };
+		6DF8ABAF4BA02DF7019906AA /* WatchMessages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F76D0A6EC5CAC68E060E0F1 /* WatchMessages.swift */; };
+		8E554C1BAE52958D2913E175 /* WatchSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20291F7ADF258CB49B6D1B57 /* WatchSessionManager.swift */; };
+		8E94AB2BE773E2E5ED39DF15 /* CropView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEC807244BA7A6E9C90D1442 /* CropView.swift */; };
+		A0F00D417B4209F1060A4CB1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D7CE9D61C8CB80C591486F69 /* Assets.xcassets */; };
+		B3989D1634B7D57D4618FD35 /* GalleryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1128D40E038466B38A6AE81C /* GalleryDetailView.swift */; };
+		B5CE4EF7A03FE00F5D3D36F6 /* RemoteShutterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A6157B0A57D93C262D9FB2F /* RemoteShutterView.swift */; };
+		B6995F9B2F288021A9F622D0 /* EditorPanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D6F59838E6D1DE8F5A14B3 /* EditorPanels.swift */; };
+		C614EC264AEF863C68DE3E9B /* PhotoStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99A42947C710687A52241F6 /* PhotoStoreTests.swift */; };
+		EB42D57A8FBB3835B9863758 /* FilterPreviewProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C79819347842E899FCFF80D0 /* FilterPreviewProvider.swift */; };
+		EF3FB2674754F2E3F2C878B9 /* Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = 652E49DDFDD561F8C1502BE7 /* Support.swift */; };
+		F0F3499D801EDB37605E8EC3 /* FilterEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1286EC37D9CF7A67563CDB6B /* FilterEngine.swift */; };
+		F8FEABE7B1ACE480BCEA3752 /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B69747D8D213E6CDF2627F04 /* CameraView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		280EA83747140968125ADFA2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 37F45F377B4C738431F7EE3C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6CE7023DDDBB3F9EF5952D72;
+			remoteInfo = SedatedLens;
+		};
+		5B462FADE79C6C520B47917A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 37F45F377B4C738431F7EE3C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7767C04825656D5A7FE4BDAE;
+			remoteInfo = SedatedLensWatch;
+		};
+		92911E7163B65D0CFDF8CF85 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 37F45F377B4C738431F7EE3C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6CE7023DDDBB3F9EF5952D72;
+			remoteInfo = SedatedLens;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C591D4CCEEAC61F978CDE889 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				1EB4662FF06A8BEAC2F07DAD /* SedatedLensWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		04248561D59A57C7EE846C15 /* SedatedLensTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SedatedLensTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		07D6F59838E6D1DE8F5A14B3 /* EditorPanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorPanels.swift; sourceTree = "<group>"; };
+		1128D40E038466B38A6AE81C /* GalleryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryDetailView.swift; sourceTree = "<group>"; };
+		1286EC37D9CF7A67563CDB6B /* FilterEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterEngine.swift; sourceTree = "<group>"; };
+		189F51928DF40D7432544774 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		1B7E506FA5CB4D0596FD9E9C /* RetroCameraCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetroCameraCatalog.swift; sourceTree = "<group>"; };
+		20291F7ADF258CB49B6D1B57 /* WatchSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSessionManager.swift; sourceTree = "<group>"; };
+		2A3C38C55AD18A1F113C92C6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		336634FDCD690571EFE43D8A /* PhoneSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneSessionManager.swift; sourceTree = "<group>"; };
+		35F4682B3D03C5F71EFBB3D8 /* Contracts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Contracts.swift; sourceTree = "<group>"; };
+		4A6157B0A57D93C262D9FB2F /* RemoteShutterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteShutterView.swift; sourceTree = "<group>"; };
+		4B716E3A2247008E3B70B2A5 /* EditAdjustmentsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditAdjustmentsTests.swift; sourceTree = "<group>"; };
+		4F76D0A6EC5CAC68E060E0F1 /* WatchMessages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchMessages.swift; sourceTree = "<group>"; };
+		5FDF7D21E507201CA348ACF1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		64220BEE4E8AA1FAC1969ECE /* SmokeUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmokeUITests.swift; sourceTree = "<group>"; };
+		652E49DDFDD561F8C1502BE7 /* Support.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Support.swift; sourceTree = "<group>"; };
+		72119DD34B462226C88D961D /* CameraService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraService.swift; sourceTree = "<group>"; };
+		84032F22686405408545BEDC /* EditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorView.swift; sourceTree = "<group>"; };
+		8AFE113D87D6FA2C7D478C53 /* SedatedLensApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SedatedLensApp.swift; sourceTree = "<group>"; };
+		8E9EA111D398BA6BE4787CAF /* ViewfinderComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewfinderComponents.swift; sourceTree = "<group>"; };
+		96F59488B930B4323EBE84B5 /* SedatedLens.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SedatedLens.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F2DDE669CA978C877C84872 /* RetouchCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetouchCanvas.swift; sourceTree = "<group>"; };
+		A3B8A6E57FCFE08033C8426A /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
+		AAC8FC064F2E83CA3F31ED01 /* SedatedLensWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SedatedLensWatchApp.swift; sourceTree = "<group>"; };
+		B1D83B856ED5FC7105F09683 /* EditorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorViewModel.swift; sourceTree = "<group>"; };
+		B69747D8D213E6CDF2627F04 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		C79819347842E899FCFF80D0 /* FilterPreviewProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterPreviewProvider.swift; sourceTree = "<group>"; };
+		C803FD644756FE86B92A1CFF /* FilterEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterEngineTests.swift; sourceTree = "<group>"; };
+		D7CE9D61C8CB80C591486F69 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D93FDC3C27E2FCBC782F5279 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EBC8D35F928F8EC11FE5649F /* PhotoStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoStore.swift; sourceTree = "<group>"; };
+		F028B4733072B5A53FE8BCCD /* SedatedLensUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SedatedLensUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5721B240A9C129F640C87B9 /* SedatedLensWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SedatedLensWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F99A42947C710687A52241F6 /* PhotoStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoStoreTests.swift; sourceTree = "<group>"; };
+		FEC807244BA7A6E9C90D1442 /* CropView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CropView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0D120D7A4FEA4CDE45D271F7 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				4E6F42F0D43769C53333A665 /* SedatedLensTests */,
+				F62ACB3BA4D0D606E29801B4 /* SedatedLensUITests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		1DE48E03C1BE95A29A514D82 /* SedatedLens */ = {
+			isa = PBXGroup;
+			children = (
+				89ADFE4D64B23CEEF7C08B02 /* App */,
+				95AAF57CE18639ABE42FDB44 /* Camera */,
+				D1CE5ADE3EB07A35D8575DDA /* Connectivity */,
+				C6F787FE42470CF70F373DE5 /* Editor */,
+				3052B6063FAA6226BEA183CA /* Filters */,
+				4161E53AB8AC1DA30CA04B43 /* Gallery */,
+				96F627D8EB47744277F5785E /* Resources */,
+			);
+			path = SedatedLens;
+			sourceTree = "<group>";
+		};
+		3052B6063FAA6226BEA183CA /* Filters */ = {
+			isa = PBXGroup;
+			children = (
+				1286EC37D9CF7A67563CDB6B /* FilterEngine.swift */,
+				C79819347842E899FCFF80D0 /* FilterPreviewProvider.swift */,
+				1B7E506FA5CB4D0596FD9E9C /* RetroCameraCatalog.swift */,
+			);
+			path = Filters;
+			sourceTree = "<group>";
+		};
+		3BE64A4CB198D2D188FDD0A9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				96F59488B930B4323EBE84B5 /* SedatedLens.app */,
+				04248561D59A57C7EE846C15 /* SedatedLensTests.xctest */,
+				F028B4733072B5A53FE8BCCD /* SedatedLensUITests.xctest */,
+				F5721B240A9C129F640C87B9 /* SedatedLensWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4161E53AB8AC1DA30CA04B43 /* Gallery */ = {
+			isa = PBXGroup;
+			children = (
+				1128D40E038466B38A6AE81C /* GalleryDetailView.swift */,
+				A3B8A6E57FCFE08033C8426A /* GalleryView.swift */,
+				EBC8D35F928F8EC11FE5649F /* PhotoStore.swift */,
+			);
+			path = Gallery;
+			sourceTree = "<group>";
+		};
+		4E6F42F0D43769C53333A665 /* SedatedLensTests */ = {
+			isa = PBXGroup;
+			children = (
+				4B716E3A2247008E3B70B2A5 /* EditAdjustmentsTests.swift */,
+				C803FD644756FE86B92A1CFF /* FilterEngineTests.swift */,
+				F99A42947C710687A52241F6 /* PhotoStoreTests.swift */,
+			);
+			path = SedatedLensTests;
+			sourceTree = "<group>";
+		};
+		53D8DDC9AD110787A3BFB9D2 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				4F76D0A6EC5CAC68E060E0F1 /* WatchMessages.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		89ADFE4D64B23CEEF7C08B02 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				35F4682B3D03C5F71EFBB3D8 /* Contracts.swift */,
+				189F51928DF40D7432544774 /* RootView.swift */,
+				8AFE113D87D6FA2C7D478C53 /* SedatedLensApp.swift */,
+				652E49DDFDD561F8C1502BE7 /* Support.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		95AAF57CE18639ABE42FDB44 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				72119DD34B462226C88D961D /* CameraService.swift */,
+				B69747D8D213E6CDF2627F04 /* CameraView.swift */,
+				8E9EA111D398BA6BE4787CAF /* ViewfinderComponents.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		96F627D8EB47744277F5785E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D7CE9D61C8CB80C591486F69 /* Assets.xcassets */,
+				5FDF7D21E507201CA348ACF1 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AE984EF665C24918839A4FAF /* SedatedLensWatch */ = {
+			isa = PBXGroup;
+			children = (
+				D93FDC3C27E2FCBC782F5279 /* Assets.xcassets */,
+				2A3C38C55AD18A1F113C92C6 /* Info.plist */,
+				4A6157B0A57D93C262D9FB2F /* RemoteShutterView.swift */,
+				AAC8FC064F2E83CA3F31ED01 /* SedatedLensWatchApp.swift */,
+				20291F7ADF258CB49B6D1B57 /* WatchSessionManager.swift */,
+			);
+			path = SedatedLensWatch;
+			sourceTree = "<group>";
+		};
+		C6F787FE42470CF70F373DE5 /* Editor */ = {
+			isa = PBXGroup;
+			children = (
+				FEC807244BA7A6E9C90D1442 /* CropView.swift */,
+				07D6F59838E6D1DE8F5A14B3 /* EditorPanels.swift */,
+				84032F22686405408545BEDC /* EditorView.swift */,
+				B1D83B856ED5FC7105F09683 /* EditorViewModel.swift */,
+				9F2DDE669CA978C877C84872 /* RetouchCanvas.swift */,
+			);
+			path = Editor;
+			sourceTree = "<group>";
+		};
+		D1CE5ADE3EB07A35D8575DDA /* Connectivity */ = {
+			isa = PBXGroup;
+			children = (
+				336634FDCD690571EFE43D8A /* PhoneSessionManager.swift */,
+			);
+			path = Connectivity;
+			sourceTree = "<group>";
+		};
+		ECC4CA2A45AD6E0F5628E373 = {
+			isa = PBXGroup;
+			children = (
+				1DE48E03C1BE95A29A514D82 /* SedatedLens */,
+				AE984EF665C24918839A4FAF /* SedatedLensWatch */,
+				53D8DDC9AD110787A3BFB9D2 /* Shared */,
+				0D120D7A4FEA4CDE45D271F7 /* Tests */,
+				3BE64A4CB198D2D188FDD0A9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F62ACB3BA4D0D606E29801B4 /* SedatedLensUITests */ = {
+			isa = PBXGroup;
+			children = (
+				64220BEE4E8AA1FAC1969ECE /* SmokeUITests.swift */,
+			);
+			path = SedatedLensUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		588F9B233203268071AC41D3 /* SedatedLensTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F463DECB7814393D6242DD51 /* Build configuration list for PBXNativeTarget "SedatedLensTests" */;
+			buildPhases = (
+				C9A5F1C724F2DDB51C400FD1 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8F458CE194698AB89814539B /* PBXTargetDependency */,
+			);
+			name = SedatedLensTests;
+			packageProductDependencies = (
+			);
+			productName = SedatedLensTests;
+			productReference = 04248561D59A57C7EE846C15 /* SedatedLensTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6CE7023DDDBB3F9EF5952D72 /* SedatedLens */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D621C1231AB021F099D975AA /* Build configuration list for PBXNativeTarget "SedatedLens" */;
+			buildPhases = (
+				8775CE58E76CC854EF468725 /* Sources */,
+				1F6CEC9175B29F7279D62374 /* Resources */,
+				C591D4CCEEAC61F978CDE889 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				86C8DFDF31106F9001A7AA73 /* PBXTargetDependency */,
+			);
+			name = SedatedLens;
+			packageProductDependencies = (
+			);
+			productName = SedatedLens;
+			productReference = 96F59488B930B4323EBE84B5 /* SedatedLens.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7767C04825656D5A7FE4BDAE /* SedatedLensWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 90F6629A781EC2B837B203CD /* Build configuration list for PBXNativeTarget "SedatedLensWatch" */;
+			buildPhases = (
+				3793C6759996EC49EC049AC9 /* Sources */,
+				5825AB0353E57E82FCEED2F6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SedatedLensWatch;
+			packageProductDependencies = (
+			);
+			productName = SedatedLensWatch;
+			productReference = F5721B240A9C129F640C87B9 /* SedatedLensWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		793CCF148E5AE582ED2F3790 /* SedatedLensUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8EDF57CC08517F4A542168CF /* Build configuration list for PBXNativeTarget "SedatedLensUITests" */;
+			buildPhases = (
+				4572E085E09292A27D07D76F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F334542FC65FD50C224529F8 /* PBXTargetDependency */,
+			);
+			name = SedatedLensUITests;
+			packageProductDependencies = (
+			);
+			productName = SedatedLensUITests;
+			productReference = F028B4733072B5A53FE8BCCD /* SedatedLensUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		37F45F377B4C738431F7EE3C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					588F9B233203268071AC41D3 = {
+						ProvisioningStyle = Automatic;
+					};
+					6CE7023DDDBB3F9EF5952D72 = {
+						ProvisioningStyle = Automatic;
+					};
+					7767C04825656D5A7FE4BDAE = {
+						ProvisioningStyle = Automatic;
+					};
+					793CCF148E5AE582ED2F3790 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 6CE7023DDDBB3F9EF5952D72;
+					};
+				};
+			};
+			buildConfigurationList = 039B6FB83DD1451A6291D6A1 /* Build configuration list for PBXProject "SedatedLens" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = ECC4CA2A45AD6E0F5628E373;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3BE64A4CB198D2D188FDD0A9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6CE7023DDDBB3F9EF5952D72 /* SedatedLens */,
+				588F9B233203268071AC41D3 /* SedatedLensTests */,
+				793CCF148E5AE582ED2F3790 /* SedatedLensUITests */,
+				7767C04825656D5A7FE4BDAE /* SedatedLensWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1F6CEC9175B29F7279D62374 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0F00D417B4209F1060A4CB1 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5825AB0353E57E82FCEED2F6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5F68095E5BEC4AFA624B84DF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3793C6759996EC49EC049AC9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5CE4EF7A03FE00F5D3D36F6 /* RemoteShutterView.swift in Sources */,
+				429CA3197427ECCA0B9D1A10 /* SedatedLensWatchApp.swift in Sources */,
+				6DF8ABAF4BA02DF7019906AA /* WatchMessages.swift in Sources */,
+				8E554C1BAE52958D2913E175 /* WatchSessionManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4572E085E09292A27D07D76F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0222CB5068C0F14B33582ECF /* SmokeUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8775CE58E76CC854EF468725 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				469571C0C4EEAB99153FB21A /* CameraService.swift in Sources */,
+				F8FEABE7B1ACE480BCEA3752 /* CameraView.swift in Sources */,
+				32F4E3FA896B92F64609F696 /* Contracts.swift in Sources */,
+				8E94AB2BE773E2E5ED39DF15 /* CropView.swift in Sources */,
+				B6995F9B2F288021A9F622D0 /* EditorPanels.swift in Sources */,
+				1AB272C254329C6F075009CD /* EditorView.swift in Sources */,
+				4AB1ECDD91D00D035FFA58C9 /* EditorViewModel.swift in Sources */,
+				F0F3499D801EDB37605E8EC3 /* FilterEngine.swift in Sources */,
+				EB42D57A8FBB3835B9863758 /* FilterPreviewProvider.swift in Sources */,
+				B3989D1634B7D57D4618FD35 /* GalleryDetailView.swift in Sources */,
+				24BE744DB0F43D0948DA9434 /* GalleryView.swift in Sources */,
+				6193A4C5CA2EE6C9EE65D074 /* PhoneSessionManager.swift in Sources */,
+				29DE5B96FD140DEB5546C9A0 /* PhotoStore.swift in Sources */,
+				29CAAA6A791D9C8545A26F98 /* RetouchCanvas.swift in Sources */,
+				3A7F1738BADE9FE61C7756D6 /* RetroCameraCatalog.swift in Sources */,
+				1E4275445991A52B45F17829 /* RootView.swift in Sources */,
+				192E50214CFC83D7D778E366 /* SedatedLensApp.swift in Sources */,
+				EF3FB2674754F2E3F2C878B9 /* Support.swift in Sources */,
+				38ED635E87543C6E9582089A /* ViewfinderComponents.swift in Sources */,
+				17699E738910583B1198EF61 /* WatchMessages.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9A5F1C724F2DDB51C400FD1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35CE48ABBB96D191C995D240 /* EditAdjustmentsTests.swift in Sources */,
+				2F05858461E81F1ECC96AE4A /* FilterEngineTests.swift in Sources */,
+				C614EC264AEF863C68DE3E9B /* PhotoStoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		86C8DFDF31106F9001A7AA73 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7767C04825656D5A7FE4BDAE /* SedatedLensWatch */;
+			targetProxy = 5B462FADE79C6C520B47917A /* PBXContainerItemProxy */;
+		};
+		8F458CE194698AB89814539B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6CE7023DDDBB3F9EF5952D72 /* SedatedLens */;
+			targetProxy = 92911E7163B65D0CFDF8CF85 /* PBXContainerItemProxy */;
+		};
+		F334542FC65FD50C224529F8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6CE7023DDDBB3F9EF5952D72 /* SedatedLens */;
+			targetProxy = 280EA83747140968125ADFA2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		017FEA0228D1F06E203E114A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicksepka.SedatedLensTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SedatedLens.app/SedatedLens";
+			};
+			name = Release;
+		};
+		4AE44C4C7B70D257DB9BE42D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicksepka.SedatedLensUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SedatedLens;
+			};
+			name = Release;
+		};
+		4F8A5BA3C3488CFCCD1DD264 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		520D728E92EDA79BD890B203 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicksepka.SedatedLensUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SedatedLens;
+			};
+			name = Debug;
+		};
+		5E759F1B799661DE27288458 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		6DE52164978A7A8DEA51CA95 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = SedatedLens/Resources/Info.plist;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicksepka.SedatedLens;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A649A407532F7A53A8141969 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicksepka.SedatedLensTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SedatedLens.app/SedatedLens";
+			};
+			name = Debug;
+		};
+		CCC57222DDCCE48E49BED164 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = SedatedLensWatch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicksepka.SedatedLens.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WKApplication = YES;
+				WKCompanionAppBundleIdentifier = com.nicksepka.SedatedLens;
+			};
+			name = Release;
+		};
+		E42EA25DE56B56E55C24FEC2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = SedatedLens/Resources/Info.plist;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicksepka.SedatedLens;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F472C9AECF457D8C450ABC84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = SedatedLensWatch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicksepka.SedatedLens.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WKApplication = YES;
+				WKCompanionAppBundleIdentifier = com.nicksepka.SedatedLens;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		039B6FB83DD1451A6291D6A1 /* Build configuration list for PBXProject "SedatedLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E759F1B799661DE27288458 /* Debug */,
+				4F8A5BA3C3488CFCCD1DD264 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8EDF57CC08517F4A542168CF /* Build configuration list for PBXNativeTarget "SedatedLensUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				520D728E92EDA79BD890B203 /* Debug */,
+				4AE44C4C7B70D257DB9BE42D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		90F6629A781EC2B837B203CD /* Build configuration list for PBXNativeTarget "SedatedLensWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F472C9AECF457D8C450ABC84 /* Debug */,
+				CCC57222DDCCE48E49BED164 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D621C1231AB021F099D975AA /* Build configuration list for PBXNativeTarget "SedatedLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E42EA25DE56B56E55C24FEC2 /* Debug */,
+				6DE52164978A7A8DEA51CA95 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F463DECB7814393D6242DD51 /* Build configuration list for PBXNativeTarget "SedatedLensTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A649A407532F7A53A8141969 /* Debug */,
+				017FEA0228D1F06E203E114A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 37F45F377B4C738431F7EE3C /* Project object */;
+}
