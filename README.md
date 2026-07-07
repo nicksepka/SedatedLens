@@ -90,7 +90,7 @@ xcodebuild test -project SedatedLens.xcodeproj -scheme SedatedLens \
    pick your **Team** (your personal Apple ID works — add it under
    Xcode → Settings → Accounts if it isn't there).
 3. If the bundle identifier collides for you, change the prefix in
-   `project.yml` (`com.nicksepka`) and regenerate — the watch app's
+   `project.yml` (`com.nicholassepka`) and regenerate — the watch app's
    `WKCompanionAppBundleIdentifier` must stay `<iOS bundle id>` and the watch
    bundle id must stay `<iOS bundle id>.watchkitapp`.
 4. Plug in (or WiFi-pair) your iPhone, select the **SedatedLens** scheme with
@@ -104,6 +104,13 @@ xcodebuild test -project SedatedLens.xcodeproj -scheme SedatedLens \
 
 Note: with a free Apple ID, the app signature expires after 7 days — just
 press Run again to reinstall.
+
+**iCloud gotcha:** if this repo lives in an iCloud-synced folder (Desktop or
+Documents with Desktop & Documents sync on), don't point DerivedData into the
+repo — iCloud tags the build products with extended attributes and codesign
+fails with "resource fork, Finder information, or similar detritus not
+allowed". Xcode's default DerivedData location (`~/Library/Developer/...`)
+is safe and is what Xcode uses out of the box.
 
 ## License
 

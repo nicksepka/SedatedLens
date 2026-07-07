@@ -23,6 +23,6 @@
 	<key>WKApplication</key>
 	<true/>
 	<key>WKCompanionAppBundleIdentifier</key>
-	<string>com.nicksepka.SedatedLens</string>
+	<string>com.nicholassepka.SedatedLens</string>
 </dict>
 </plist>
